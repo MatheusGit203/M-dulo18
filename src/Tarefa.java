@@ -1,8 +1,8 @@
 
-@Tabela("Tarefa")
+@Tabela("Tabela")
 public class Tarefa {
 
-     public Tarefa() {
+     public void TarefaEbac() {
 
      }
 
